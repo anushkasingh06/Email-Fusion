@@ -42,3 +42,10 @@ On the notebook's recorded 20% test split (196 messages), the RBF SVM achieved *
 ## Important Notes
 
 The extraction script uses local Windows-style download paths and requires adjustment for other operating systems. Use an appropriate Gmail authentication method and never commit account passwords, app passwords, or downloaded private emails to a public repository. The notebook also expects a local Excel dataset; update the file path before running it.
+
+
+## Model Comparison Visual
+
+The chart below reproduces the test-accuracy values saved in the notebook. It is a visualization of the notebook's recorded results, not a new training run.
+
+![Classifier test accuracy comparison](docs/model-accuracy.svg)
